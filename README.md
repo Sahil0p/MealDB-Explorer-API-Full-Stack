@@ -202,11 +202,6 @@ Loads minimal meals instantly + merges cached full meals automatically.
 
 ---
 
-# 🖼️ Screenshots (Optional)
-> ![Homepage](./screenshots/home.png)
-
----
-
 # 🤝 Contributing  
 Pull Requests are welcome!  
 Follow the standard GitHub fork → branch → commit → PR workflow.
